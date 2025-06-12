@@ -5,19 +5,4 @@
 ### [규칙](https://github.com/Perdume/Numbers-game/wiki/%EA%B7%9C%EC%B9%99)
 
 ## 능력
-* ?
-* ?
-* ?
-* ?
-* ?
-* ?
-* ?
-* ?
-* ?
-* ?
-* ?
-* ?
-* ?
-* ?
-* ?
-* ?
+* 비공개
