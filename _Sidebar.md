@@ -5,5 +5,5 @@
 ### [규칙](https://github.com/Perdume/Numbers-game/wiki/%EA%B7%9C%EC%B9%99)
 
 ## 능력
-### [시즌1]
-### [시즌2]
+### [[시즌1]](https://github.com/Perdume/Numbers-game/wiki/%EB%8A%A5%EB%A0%A5%E2%80%90%EC%8B%9C%EC%A6%8C-1)
+### [[시즌2]](https://github.com/Perdume/Numbers-game/wiki/%EB%8A%A5%EB%A0%A5%E2%80%90%EC%8B%9C%EC%A6%8C-2)
