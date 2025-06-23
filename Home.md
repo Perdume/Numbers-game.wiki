@@ -1,1 +1,1 @@
-Welcome to the Numbers-game wiki!
+메인 퍼피아 게임 위키입니다 모르는것을 여기서 찾아보세요
