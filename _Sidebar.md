@@ -7,4 +7,4 @@
 ## 능력
 ### [[시즌1]](https://github.com/Perdume/Numbers-game/wiki/%EB%8A%A5%EB%A0%A5%E2%80%90%EC%8B%9C%EC%A6%8C-1)
 ### [[시즌2]](https://github.com/Perdume/Numbers-game/wiki/%EB%8A%A5%EB%A0%A5%E2%80%90%EC%8B%9C%EC%A6%8C-2)
-### [[시즌3]](https://github.com/Perdume/Numbers-game/wiki/%5B%EC%8B%9C%EC%A6%8C3%5D)
+### [[시즌3]](https://github.com/Perdume/Numbers-game/wiki/%EB%8A%A5%EB%A0%A5%E2%80%90%EC%8B%9C%EC%A6%8C-3)
